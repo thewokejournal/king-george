@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Racecourse Pharmacy — Harare, Zimbabwe | Convenient Care, Close to Home",
+  title: "TopCare Pharmacy — Harare, Zimbabwe | Quality Care You Can Trust",
   description:
-    "Racecourse Pharmacy is a trusted community pharmacy in the Racecourse area of Harare offering prescription dispensing, chronic medication refills, wellness support, same-day delivery, and free blood pressure monitoring. Licensed by the Pharmacists Council of Zimbabwe.",
+    "TopCare Pharmacy is a modern community pharmacy in Harare committed to providing reliable medicines, professional pharmaceutical services, and personalised healthcare support. Licensed by the Pharmacists Council of Zimbabwe.",
   icons: {
     icon: "/favicon.png",
   },

@@ -56,8 +56,8 @@ export default function Home() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <img src="/logo.png" alt="Racecourse Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-              <span className="text-2xl font-bold text-foreground">Racecourse Pharmacy</span>
+              <img src="/logo.png" alt="TopCare Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+              <span className="text-2xl font-bold text-foreground">TopCare Pharmacy</span>
             </div>
             <div className="hidden md:flex items-center gap-8">
               <a href="#home" className={`text-muted-foreground hover:text-primary`}>
@@ -111,23 +111,23 @@ export default function Home() {
                 </Badge>
               </div>
               <h1 className={`text-4xl md:text-6xl font-bold text-foreground leading-tight`}>
-                Convenient Care,
+                Quality Care
                 <br />
-                <span className="text-muted-foreground">Close to Home</span>
+                <span className="text-muted-foreground">You Can Trust</span>
               </h1>
               <p className={`text-lg text-muted-foreground max-w-full md:max-w-md`}>
-                Trusted community pharmacy in the Racecourse area providing convenient access to essential medicines, professional pharmaceutical services, and personalised care.
+                Modern community pharmacy in Harare committed to providing reliable medicines, professional pharmaceutical services, and personalised healthcare support.
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <Button className="bg-[#0B7138] hover:bg-[#095c30] text-white px-6 py-3 md:px-8 md:py-6 text-base md:text-lg">
                   Order Medicines
                   <ChevronRight className="w-5 h-5 ml-2" />
                 </Button>
-                <a href="https://wa.me/263776780345?text=Hi%20Racecourse%20Pharmacy%2C%20please%20check%20stock%20for..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
+                <a href="https://wa.me/263778123456?text=Hi%20TopCare%20Pharmacy%2C%20please%20check%20stock%20for..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
                   <Search className="w-4 h-4" /> WhatsApp Your Prescription
                 </a>
                 <a
-                  href="tel:+263242678345"
+                  href="tel:+263242812456"
                   className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}
                 >
                   <Phone className="w-4 h-4" /> Speak to a Pharmacist
@@ -333,12 +333,12 @@ export default function Home() {
               {
                 icon: Truck,
                 name: "Same-Day Delivery",
-                desc: "Delivery within Racecourse and surrounding areas",
+                desc: "Delivery within Harare and surrounding areas",
               },
               {
                 icon: Phone,
-                name: "Community Health Advice",
-                desc: "Trusted guidance for your family's health needs",
+                name: "Community Health Support",
+                desc: "Personalised healthcare support for families",
               },
             ].map((service, index) => (
               <Card key={index} className={`p-6 hover:shadow-lg transition-shadow cursor-pointer bg-card border-border`}>
@@ -357,7 +357,7 @@ export default function Home() {
       <section id="products" className={`py-20 bg-background`}>
         <div className="container mx-auto px-4">
           <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Medicine Inventory</h2>
-          <p className={`text-center text-muted-foreground mb-12`}>Quality medicines for your health needs — Available at Racecourse Pharmacy</p>
+          <p className={`text-center text-muted-foreground mb-12`}>Quality medicines for your health needs — Available at TopCare Pharmacy</p>
           {(
             [
               {
@@ -554,18 +554,18 @@ export default function Home() {
             {[
               {
                 rating: 5,
-                text: "Very convenient location in Racecourse. The staff are friendly and professional. They always have my chronic medication in stock.",
-                author: "C. Marondera",
+                text: "TopCare Pharmacy in Belgravia is excellent! Modern facility with professional staff who really care. They always have what I need.",
+                author: "M. Chigumba",
               },
               {
                 rating: 5,
-                text: "Been coming to Racecourse Pharmacy for years. Close to home and excellent service. The pharmacist is very knowledgeable and helpful.",
-                author: "S. Chitepo",
+                text: "Been using TopCare for my family's medication needs. Reliable service and the pharmacist is very knowledgeable. Highly recommend!",
+                author: "T. Mukwende",
               },
               {
                 rating: 5,
-                text: "Great community pharmacy! Same-day delivery is so convenient. Staff took time to explain my new medication properly.",
-                author: "N. Khumalo",
+                text: "Great pharmacy! Same-day delivery is convenient and staff are always helpful. They took time to counsel me on my medication.",
+                author: "P. Zvobgo",
               },
             ].map((review, index) => (
               <Card key={index} className={`p-6 bg-card border-border`}>
@@ -597,9 +597,9 @@ export default function Home() {
           <div className={`gradient-delivery rounded-3xl p-12 relative overflow-hidden`}>
             <div className="relative z-10 max-w-xl">
               <h2 className={`text-4xl font-bold text-foreground mb-4`}>
-                Same-day delivery in Racecourse
+                Same-day delivery within Harare
                 <br />
-                Next-day delivery within greater Harare
+                Next-day delivery for surrounding areas
               </h2>
               <Button className={`bg-white text-primary hover:bg-gray-100`}>
                 WhatsApp Your Prescription
@@ -627,11 +627,11 @@ export default function Home() {
             {[
               {
                   q: "Where are you located?",
-                  a: "We are located at Racecourse Shopping Centre on Cripps Road in the Racecourse area of Harare.",
+                  a: "We are located at Shop 6, Belgravia Shopping Centre on Josiah Tongogara Avenue in Harare.",
                 },
                 {
                   q: "Do you offer delivery?",
-                  a: "Yes — same-day delivery within Racecourse and surrounding areas, plus next-day delivery within greater Harare.",
+                  a: "Yes — same-day delivery within Harare and next-day delivery for surrounding areas.",
                 },
                 {
                   q: "Do you do blood pressure monitoring?",
@@ -668,11 +668,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <img src="/logo.png" alt="Racecourse Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-                <span className="text-xl font-bold">Racecourse Pharmacy</span>
+                <img src="/logo.png" alt="TopCare Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+                <span className="text-xl font-bold">TopCare Pharmacy</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                Convenient Care, Close to Home
+                Quality Care You Can Trust
               </p>
             </div>
             <div>
@@ -681,20 +681,20 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div>+263 242 678 345</div>
+                    <div>+263 242 812 456</div>
                     <div className="text-xs">Main Line</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-2">
                   <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div>+263 77 678 0345</div>
+                    <div>+263 77 812 3456</div>
                     <div className="text-xs">WhatsApp Available</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-2">
                   <Mail className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>info@racecoursepharmacy.co.zw</div>
+                  <div>info@topcarepharmacy.co.zw</div>
                 </div>
               </div>
             </div>
@@ -704,9 +704,9 @@ export default function Home() {
                 <div className="flex items-start gap-2">
                   <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>
-                    <div className="font-medium text-white">Racecourse Branch</div>
-                    <div>Racecourse Shopping Centre</div>
-                    <div>Cripps Road, Harare</div>
+                    <div className="font-medium text-white">Belgravia Branch</div>
+                    <div>Shop 6, Belgravia Shopping Centre</div>
+                    <div>Josiah Tongogara Avenue, Harare</div>
                   </div>
                 </div>
               </div>
@@ -741,7 +741,7 @@ export default function Home() {
           <div className="border-t border-gray-800 pt-8">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <p className="text-sm text-gray-400">
-                © 2025 Racecourse Pharmacy. All rights reserved. Licensed by Pharmacists Council of Zimbabwe.
+                © 2025 TopCare Pharmacy. All rights reserved. Licensed by Pharmacists Council of Zimbabwe.
               </p>
               <div className="flex items-center gap-6 text-sm text-gray-400">
                 <a href="#" className="hover:text-white">
@@ -758,10 +758,10 @@ export default function Home() {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/263776780345"
+        href="https://wa.me/263778123456"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp Racecourse Pharmacy"
+        aria-label="WhatsApp TopCare Pharmacy"
         className={`fixed bottom-6 right-6 w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-lg transition-colors duration-300 ease-in-out hover:opacity-95 z-50 relative`}
       >
         <span className="absolute -inset-1 rounded-full bg-primary opacity-20 animate-ping"></span>
@@ -782,7 +782,7 @@ export default function Home() {
 
       {/* Call Pharmacy Button */}
       <a
-        href="tel:+263242678345"
+        href="tel:+263242812456"
         className={`fixed bottom-40 right-6 bg-primary text-white px-6 py-3 rounded-full shadow-lg transition-opacity hover:opacity-90 z-50 flex items-center gap-2`}
       >
         <Phone className="w-5 h-5" />
