@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "The Medicine Chest Pharmacy — Harare, Zimbabwe | Trusted Care for Every Family",
+  title: "Racecourse Pharmacy — Harare, Zimbabwe | Convenient Care, Close to Home",
   description:
-    "The Medicine Chest Pharmacy is a community pharmacy with branches across Harare offering prescription dispensing, chronic medication refills, wellness support, same-day delivery, and free blood pressure monitoring. Licensed by the Pharmacists Council of Zimbabwe.",
+    "Racecourse Pharmacy is a trusted community pharmacy in the Racecourse area of Harare offering prescription dispensing, chronic medication refills, wellness support, same-day delivery, and free blood pressure monitoring. Licensed by the Pharmacists Council of Zimbabwe.",
   icons: {
     icon: "/favicon.png",
   },

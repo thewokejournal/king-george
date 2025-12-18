@@ -56,8 +56,8 @@ export default function Home() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <img src="/logo.png" alt="The Medicine Chest Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-              <span className="text-2xl font-bold text-foreground">The Medicine Chest</span>
+              <img src="/logo.png" alt="Racecourse Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+              <span className="text-2xl font-bold text-foreground">Racecourse Pharmacy</span>
             </div>
             <div className="hidden md:flex items-center gap-8">
               <a href="#home" className={`text-muted-foreground hover:text-primary`}>
@@ -111,31 +111,31 @@ export default function Home() {
                 </Badge>
               </div>
               <h1 className={`text-4xl md:text-6xl font-bold text-foreground leading-tight`}>
-                Trusted Care
+                Convenient Care,
                 <br />
-                <span className="text-muted-foreground">for Every Family</span>
+                <span className="text-muted-foreground">Close to Home</span>
               </h1>
               <p className={`text-lg text-muted-foreground max-w-full md:max-w-md`}>
-                Community pharmacy with multiple branches across Harare offering prescription dispensing, chronic medication refills, and same-day delivery.
+                Trusted community pharmacy in the Racecourse area providing convenient access to essential medicines, professional pharmaceutical services, and personalised care.
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <Button className="bg-[#0B7138] hover:bg-[#095c30] text-white px-6 py-3 md:px-8 md:py-6 text-base md:text-lg">
-                  Find a Branch
+                  Order Medicines
                   <ChevronRight className="w-5 h-5 ml-2" />
                 </Button>
-                <a href="https://wa.me/263774567890?text=Hi%20The%20Medicine%20Chest%20Pharmacy%2C%20please%20check%20stock%20for..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
+                <a href="https://wa.me/263776780345?text=Hi%20Racecourse%20Pharmacy%2C%20please%20check%20stock%20for..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
                   <Search className="w-4 h-4" /> WhatsApp Your Prescription
                 </a>
                 <a
-                  href="tel:+263242456789"
+                  href="tel:+263242678345"
                   className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}
                 >
                   <Phone className="w-4 h-4" /> Speak to a Pharmacist
                 </a>
               </div>
                 <div className={`bg-card p-4 md:p-6 rounded-2xl shadow-lg w-full md:w-auto text-center`}> 
-                  <div className={`text-4xl md:text-5xl font-bold text-foreground`}>3</div>
-                  <div className={`text-sm text-muted-foreground mt-1`}>Branches Across Harare</div>
+                  <div className={`text-4xl md:text-5xl font-bold text-foreground`}>PCZ</div>
+                  <div className={`text-sm text-muted-foreground mt-1`}>Licensed & Regulated</div>
                 </div>
             </div>
             <div className="relative">
@@ -303,7 +303,7 @@ export default function Home() {
               {
                 icon: Pill,
                 name: "Prescription Dispensing",
-                desc: "Licensed dispensing at all branches",
+                desc: "Licensed dispensing with valid prescriptions",
               },
               {
                 icon: Heart,
@@ -318,7 +318,7 @@ export default function Home() {
               {
                 icon: Thermometer,
                 name: "Free Blood Pressure Monitoring",
-                desc: "Complimentary BP checks at all branches",
+                desc: "Complimentary BP checks during operating hours",
               },
               {
                 icon: Baby,
@@ -333,12 +333,12 @@ export default function Home() {
               {
                 icon: Truck,
                 name: "Same-Day Delivery",
-                desc: "Home delivery from the nearest branch",
+                desc: "Delivery within Racecourse and surrounding areas",
               },
               {
                 icon: Phone,
-                name: "Inter-branch Stock Transfers",
-                desc: "Easy transfers between our 3 locations",
+                name: "Community Health Advice",
+                desc: "Trusted guidance for your family's health needs",
               },
             ].map((service, index) => (
               <Card key={index} className={`p-6 hover:shadow-lg transition-shadow cursor-pointer bg-card border-border`}>
@@ -357,7 +357,7 @@ export default function Home() {
       <section id="products" className={`py-20 bg-background`}>
         <div className="container mx-auto px-4">
           <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Medicine Inventory</h2>
-          <p className={`text-center text-muted-foreground mb-12`}>Quality medicines for your health needs — Available at all Medicine Chest branches</p>
+          <p className={`text-center text-muted-foreground mb-12`}>Quality medicines for your health needs — Available at Racecourse Pharmacy</p>
           {(
             [
               {
@@ -554,18 +554,18 @@ export default function Home() {
             {[
               {
                 rating: 5,
-                text: "The Borrowdale branch is so convenient! Staff are professional and always willing to help. They transferred my prescription from CBD branch seamlessly.",
-                author: "K. Matemera",
+                text: "Very convenient location in Racecourse. The staff are friendly and professional. They always have my chronic medication in stock.",
+                author: "C. Marondera",
               },
               {
                 rating: 5,
-                text: "Been using The Medicine Chest for years. All three branches are equally reliable. Great to have options across Harare!",
-                author: "P. Gumbo",
+                text: "Been coming to Racecourse Pharmacy for years. Close to home and excellent service. The pharmacist is very knowledgeable and helpful.",
+                author: "S. Chitepo",
               },
               {
                 rating: 5,
-                text: "Excellent service at the Avondale branch. The pharmacist took time to counsel me on my new medication. Very knowledgeable team.",
-                author: "T. Moyo",
+                text: "Great community pharmacy! Same-day delivery is so convenient. Staff took time to explain my new medication properly.",
+                author: "N. Khumalo",
               },
             ].map((review, index) => (
               <Card key={index} className={`p-6 bg-card border-border`}>
@@ -597,12 +597,12 @@ export default function Home() {
           <div className={`gradient-delivery rounded-3xl p-12 relative overflow-hidden`}>
             <div className="relative z-10 max-w-xl">
               <h2 className={`text-4xl font-bold text-foreground mb-4`}>
-                Same-day delivery across Harare
+                Same-day delivery in Racecourse
                 <br />
-                Coordinated from your nearest branch
+                Next-day delivery within greater Harare
               </h2>
               <Button className={`bg-white text-primary hover:bg-gray-100`}>
-                Find a Branch
+                WhatsApp Your Prescription
                 <ChevronRight className="w-4 h-4 ml-2" />
               </Button>
             </div>
@@ -626,24 +626,24 @@ export default function Home() {
           <div className="max-w-3xl mx-auto space-y-4">
             {[
               {
-                  q: "How many branches do you have?",
-                  a: "We have 3 branches across Harare: Harare CBD (First Street), Borrowdale Village, and Avondale Shopping Centre.",
+                  q: "Where are you located?",
+                  a: "We are located at Racecourse Shopping Centre on Cripps Road in the Racecourse area of Harare.",
                 },
                 {
                   q: "Do you offer delivery?",
-                  a: "Yes — same-day delivery within Harare coordinated from your nearest branch, plus scheduled monthly deliveries for chronic patients.",
+                  a: "Yes — same-day delivery within Racecourse and surrounding areas, plus next-day delivery within greater Harare.",
                 },
                 {
-                  q: "Can I transfer my prescription between branches?",
-                  a: "Yes, we offer inter-branch stock transfers. Your prescription and medication history are accessible at all our locations.",
+                  q: "Do you do blood pressure monitoring?",
+                  a: "Yes, we offer free blood pressure monitoring during operating hours.",
                 },
                 {
                   q: "Do you accept medical aid?",
-                  a: "Yes, we support selected medical aid providers at all branches. Please contact us to confirm your scheme.",
+                  a: "Yes, we support selected medical aid providers. Please contact us to confirm your scheme.",
                 },
                 {
                   q: "What payment methods do you accept?",
-                  a: "All branches accept Cash, EcoCash, OneMoney, ZIPIT, and selected Medical Aid Providers.",
+                  a: "We accept Cash, EcoCash, OneMoney, ZIPIT, and selected Medical Aid Providers.",
                 },
             ].map((faq, index) => (
               <Card key={index} className={`p-6 cursor-pointer hover:shadow-md bg-card border-border`}>
@@ -668,76 +668,64 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <img src="/logo.png" alt="The Medicine Chest Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-                <span className="text-xl font-bold">The Medicine Chest</span>
+                <img src="/logo.png" alt="Racecourse Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
+                <span className="text-xl font-bold">Racecourse Pharmacy</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                Trusted Care for Every Family
+                Convenient Care, Close to Home
               </p>
-              <div className="mt-4 space-y-2 text-sm text-muted-foreground">
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Contact</h4>
+              <div className="space-y-3 text-sm text-muted-foreground">
+                <div className="flex items-start gap-2">
+                  <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
+                  <div>
+                    <div>+263 242 678 345</div>
+                    <div className="text-xs">Main Line</div>
+                  </div>
+                </div>
+                <div className="flex items-start gap-2">
+                  <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
+                  <div>
+                    <div>+263 77 678 0345</div>
+                    <div className="text-xs">WhatsApp Available</div>
+                  </div>
+                </div>
                 <div className="flex items-start gap-2">
                   <Mail className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>info@medicinechestpharmacy.co.zw</div>
+                  <div>info@racecoursepharmacy.co.zw</div>
                 </div>
               </div>
             </div>
             <div>
-              <h4 className="font-semibold mb-4">📍 Harare CBD Branch</h4>
-              <div className="space-y-2 text-sm text-gray-400">
-                <div>101 First Street</div>
-                <div>Harare CBD</div>
-                <div className="flex items-center gap-2 mt-2">
-                  <Phone className="w-4 h-4 flex-shrink-0" />
-                  <div>+263 242 456 789</div>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Phone className="w-4 h-4 flex-shrink-0" />
-                  <div className="text-xs">WhatsApp: +263 77 456 7890</div>
+              <h4 className="font-semibold mb-4">Location</h4>
+              <div className="space-y-3 text-sm text-gray-400">
+                <div className="flex items-start gap-2">
+                  <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
+                  <div>
+                    <div className="font-medium text-white">Racecourse Branch</div>
+                    <div>Racecourse Shopping Centre</div>
+                    <div>Cripps Road, Harare</div>
+                  </div>
                 </div>
               </div>
             </div>
             <div>
-              <h4 className="font-semibold mb-4">📍 Borrowdale Branch</h4>
-              <div className="space-y-2 text-sm text-gray-400">
-                <div>Borrowdale Village</div>
-                <div>Shopping Centre</div>
-                <div className="flex items-center gap-2 mt-2">
-                  <Phone className="w-4 h-4 flex-shrink-0" />
-                  <div>+263 242 555 210</div>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Phone className="w-4 h-4 flex-shrink-0" />
-                  <div className="text-xs">WhatsApp: +263 77 555 0210</div>
-                </div>
-              </div>
-              <h4 className="font-semibold mb-2 mt-4">📍 Avondale Branch</h4>
-              <div className="space-y-2 text-sm text-gray-400">
-                <div>Avondale Shopping Centre</div>
-                <div className="flex items-center gap-2 mt-2">
-                  <Phone className="w-4 h-4 flex-shrink-0" />
-                  <div>+263 242 333 901</div>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Phone className="w-4 h-4 flex-shrink-0" />
-                  <div className="text-xs">WhatsApp: +263 77 333 0901</div>
-                </div>
-              </div>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Operating Hours (All Branches)</h4>
+              <h4 className="font-semibold mb-4">Operating Hours</h4>
               <div className="space-y-2 text-sm text-gray-400">
                 <div className="flex items-center gap-2">
                   <Clock className="w-4 h-4 flex-shrink-0" />
                   <div>
                     <div className="font-medium text-white">Monday – Friday</div>
-                    <div>8:00 AM – 6:30 PM</div>
+                    <div>8:00 AM – 6:00 PM</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-2">
                   <Clock className="w-4 h-4 flex-shrink-0" />
                   <div>
                     <div className="font-medium text-white">Saturday</div>
-                    <div>8:00 AM – 3:00 PM</div>
+                    <div>8:00 AM – 2:00 PM</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-2">
@@ -753,7 +741,7 @@ export default function Home() {
           <div className="border-t border-gray-800 pt-8">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <p className="text-sm text-gray-400">
-                © 2025 The Medicine Chest Pharmacy. All rights reserved. Licensed by Pharmacists Council of Zimbabwe.
+                © 2025 Racecourse Pharmacy. All rights reserved. Licensed by Pharmacists Council of Zimbabwe.
               </p>
               <div className="flex items-center gap-6 text-sm text-gray-400">
                 <a href="#" className="hover:text-white">
@@ -770,10 +758,10 @@ export default function Home() {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/263774567890"
+        href="https://wa.me/263776780345"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp The Medicine Chest Pharmacy"
+        aria-label="WhatsApp Racecourse Pharmacy"
         className={`fixed bottom-6 right-6 w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-lg transition-colors duration-300 ease-in-out hover:opacity-95 z-50 relative`}
       >
         <span className="absolute -inset-1 rounded-full bg-primary opacity-20 animate-ping"></span>
@@ -794,11 +782,11 @@ export default function Home() {
 
       {/* Call Pharmacy Button */}
       <a
-        href="tel:+263242456789"
+        href="tel:+263242678345"
         className={`fixed bottom-40 right-6 bg-primary text-white px-6 py-3 rounded-full shadow-lg transition-opacity hover:opacity-90 z-50 flex items-center gap-2`}
       >
         <Phone className="w-5 h-5" />
-        <span className="font-medium">Call CBD Branch</span>
+        <span className="font-medium">Call Now</span>
       </a>
     </div>
   );
