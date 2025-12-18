@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "TopCare Pharmacy — Harare, Zimbabwe | Quality Care You Can Trust",
+  title: "King George Pharmacy — Harare, Zimbabwe | Trusted Community Care Since Day One",
   description:
-    "TopCare Pharmacy is a modern community pharmacy in Harare committed to providing reliable medicines, professional pharmaceutical services, and personalised healthcare support. Licensed by the Pharmacists Council of Zimbabwe.",
+    "King George Pharmacy is a long-standing community pharmacy along King George Road in Avondale, Harare providing dependable access to essential medicines, professional pharmaceutical services, and friendly, personalised care. Licensed by the Pharmacists Council of Zimbabwe.",
   icons: {
     icon: "/favicon.png",
   },
