@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "The Medicine Chest Pharmacy — Harare, Zimbabwe | Trusted Care for Every Family",
   description:
-    "The Medicine Chest Pharmacy is a well-established community pharmacy with multiple branches across Harare, offering reliable access to quality medicines, professional pharmaceutical services, and personalised care. Regulated by the Pharmacists Council of Zimbabwe.",
+    "The Medicine Chest Pharmacy is a community pharmacy with branches across Harare offering prescription dispensing, chronic medication refills, wellness support, same-day delivery, and free blood pressure monitoring. Licensed by the Pharmacists Council of Zimbabwe.",
   icons: {
     icon: "/favicon.png",
   },

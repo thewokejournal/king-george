@@ -57,7 +57,7 @@ export default function Home() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <img src="/logo.png" alt="The Medicine Chest Pharmacy Logo" className="w-10 h-10 rounded-lg object-cover" />
-              <span className="text-2xl font-bold text-foreground">The Medicine Chest Pharmacy</span>
+              <span className="text-2xl font-bold text-foreground">The Medicine Chest</span>
             </div>
             <div className="hidden md:flex items-center gap-8">
               <a href="#home" className={`text-muted-foreground hover:text-primary`}>
@@ -116,14 +116,14 @@ export default function Home() {
                 <span className="text-muted-foreground">for Every Family</span>
               </h1>
               <p className={`text-lg text-muted-foreground max-w-full md:max-w-md`}>
-                Well-established community pharmacy with multiple branches across Harare, offering reliable access to quality medicines and professional pharmaceutical services.
+                Community pharmacy with multiple branches across Harare offering prescription dispensing, chronic medication refills, and same-day delivery.
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <Button className="bg-[#0B7138] hover:bg-[#095c30] text-white px-6 py-3 md:px-8 md:py-6 text-base md:text-lg">
                   Find a Branch
                   <ChevronRight className="w-5 h-5 ml-2" />
                 </Button>
-                <a href="https://wa.me/263774567890?text=Hi%20Medicine%20Chest%20Pharmacy%2C%20please%20check%20stock%20for..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
+                <a href="https://wa.me/263774567890?text=Hi%20The%20Medicine%20Chest%20Pharmacy%2C%20please%20check%20stock%20for..." className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-medium border-border text-muted-foreground hover:bg-popover`}>
                   <Search className="w-4 h-4" /> WhatsApp Your Prescription
                 </a>
                 <a
@@ -308,7 +308,7 @@ export default function Home() {
               {
                 icon: Heart,
                 name: "Chronic Medication Refills",
-                desc: "Convenient refills across all locations",
+                desc: "Monthly refills for chronic condition management",
               },
               {
                 icon: Leaf,
@@ -332,13 +332,13 @@ export default function Home() {
               },
               {
                 icon: Truck,
-                name: "Inter-branch Stock Transfers",
-                desc: "Stock availability across all our branches",
+                name: "Same-Day Delivery",
+                desc: "Home delivery from the nearest branch",
               },
               {
                 icon: Phone,
-                name: "Corporate & Institutional Supply",
-                desc: "Bulk orders for organizations and businesses",
+                name: "Inter-branch Stock Transfers",
+                desc: "Easy transfers between our 3 locations",
               },
             ].map((service, index) => (
               <Card key={index} className={`p-6 hover:shadow-lg transition-shadow cursor-pointer bg-card border-border`}>
@@ -357,7 +357,7 @@ export default function Home() {
       <section id="products" className={`py-20 bg-background`}>
         <div className="container mx-auto px-4">
           <h2 className={`text-4xl font-bold text-center text-foreground mb-4`}>Medicine Inventory</h2>
-          <p className={`text-center text-muted-foreground mb-12`}>Quality medicines available at all Medicine Chest branches</p>
+          <p className={`text-center text-muted-foreground mb-12`}>Quality medicines for your health needs — Available at all Medicine Chest branches</p>
           {(
             [
               {
@@ -365,8 +365,8 @@ export default function Home() {
                 items: [
                   { n: "Amoxicillin 250mg / 500mg Capsules", p: "Prescription Only" },
                   { n: "Augmentin 625mg Tablets", p: "Prescription Only" },
-                  { n: "Cefuroxime 500mg", p: "Prescription Only" },
-                  { n: "Ciprofloxacin 500mg", p: "Prescription Only" },
+                  { n: "Cefuroxime 500mg Tablets", p: "Prescription Only" },
+                  { n: "Ciprofloxacin 500mg Tablets", p: "Prescription Only" },
                   { n: "Metformin 500mg / 850mg", p: "Prescription Only" },
                   { n: "Gliclazide 80mg", p: "Prescription Only" },
                   { n: "Amlodipine 5mg / 10mg", p: "Prescription Only" },
@@ -554,18 +554,18 @@ export default function Home() {
             {[
               {
                 rating: 5,
-                text: "The Medicine Chest has been my family's pharmacy for years. Excellent service at all their branches and the staff really care about their customers.",
-                author: "K. Chirwa",
+                text: "The Borrowdale branch is so convenient! Staff are professional and always willing to help. They transferred my prescription from CBD branch seamlessly.",
+                author: "K. Matemera",
               },
               {
                 rating: 5,
-                text: "Very convenient having multiple branches. I can pick up my medication at whichever location is closest. Professional and reliable service always.",
-                author: "F. Ndoro",
+                text: "Been using The Medicine Chest for years. All three branches are equally reliable. Great to have options across Harare!",
+                author: "P. Gumbo",
               },
               {
                 rating: 5,
-                text: "Great experience at the Borrowdale branch! The pharmacist took time to explain everything about my medication. Highly recommend The Medicine Chest.",
-                author: "J. Makoni",
+                text: "Excellent service at the Avondale branch. The pharmacist took time to counsel me on my new medication. Very knowledgeable team.",
+                author: "T. Moyo",
               },
             ].map((review, index) => (
               <Card key={index} className={`p-6 bg-card border-border`}>
@@ -597,7 +597,7 @@ export default function Home() {
           <div className={`gradient-delivery rounded-3xl p-12 relative overflow-hidden`}>
             <div className="relative z-10 max-w-xl">
               <h2 className={`text-4xl font-bold text-foreground mb-4`}>
-                Same-day delivery within Harare
+                Same-day delivery across Harare
                 <br />
                 Coordinated from your nearest branch
               </h2>
@@ -626,24 +626,24 @@ export default function Home() {
           <div className="max-w-3xl mx-auto space-y-4">
             {[
               {
+                  q: "How many branches do you have?",
+                  a: "We have 3 branches across Harare: Harare CBD (First Street), Borrowdale Village, and Avondale Shopping Centre.",
+                },
+                {
                   q: "Do you offer delivery?",
-                  a: "Yes — same-day delivery within Harare and scheduled monthly deliveries for chronic patients.",
+                  a: "Yes — same-day delivery within Harare coordinated from your nearest branch, plus scheduled monthly deliveries for chronic patients.",
+                },
+                {
+                  q: "Can I transfer my prescription between branches?",
+                  a: "Yes, we offer inter-branch stock transfers. Your prescription and medication history are accessible at all our locations.",
                 },
                 {
                   q: "Do you accept medical aid?",
-                  a: "Yes, we support selected medical aid providers. Please contact us to confirm your scheme.",
-                },
-                {
-                  q: "Do you do blood pressure monitoring?",
-                  a: "Yes, we offer free blood pressure monitoring during operating hours.",
-                },
-                {
-                  q: "Are you licensed and regulated?",
-                  a: "Yes — we are licensed and regulated by the Pharmacists Council of Zimbabwe (PCZ).",
+                  a: "Yes, we support selected medical aid providers at all branches. Please contact us to confirm your scheme.",
                 },
                 {
                   q: "What payment methods do you accept?",
-                  a: "We accept Cash, EcoCash, OneMoney, ZIPIT, and selected Medical Aid Providers.",
+                  a: "All branches accept Cash, EcoCash, OneMoney, ZIPIT, and selected Medical Aid Providers.",
                 },
             ].map((faq, index) => (
               <Card key={index} className={`p-6 cursor-pointer hover:shadow-md bg-card border-border`}>
@@ -674,24 +674,7 @@ export default function Home() {
               <p className="text-muted-foreground text-sm">
                 Trusted Care for Every Family
               </p>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Contact</h4>
-              <div className="space-y-3 text-sm text-muted-foreground">
-                <div className="flex items-start gap-2">
-                  <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>
-                    <div>+263 242 456 789</div>
-                    <div className="text-xs">Harare CBD Branch</div>
-                  </div>
-                </div>
-                <div className="flex items-start gap-2">
-                  <Phone className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>
-                    <div>+263 77 456 7890</div>
-                    <div className="text-xs">WhatsApp Available</div>
-                  </div>
-                </div>
+              <div className="mt-4 space-y-2 text-sm text-muted-foreground">
                 <div className="flex items-start gap-2">
                   <Mail className="w-4 h-4 mt-1 flex-shrink-0" />
                   <div>info@medicinechestpharmacy.co.zw</div>
@@ -699,28 +682,44 @@ export default function Home() {
               </div>
             </div>
             <div>
-              <h4 className="font-semibold mb-4">Our Branches</h4>
-              <div className="space-y-3 text-sm text-gray-400">
-                <div className="flex items-start gap-2">
-                  <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>
-                    <div className="font-medium text-white">Harare CBD</div>
-                    <div>101 First Street, Harare CBD</div>
-                  </div>
+              <h4 className="font-semibold mb-4">📍 Harare CBD Branch</h4>
+              <div className="space-y-2 text-sm text-gray-400">
+                <div>101 First Street</div>
+                <div>Harare CBD</div>
+                <div className="flex items-center gap-2 mt-2">
+                  <Phone className="w-4 h-4 flex-shrink-0" />
+                  <div>+263 242 456 789</div>
                 </div>
-                <div className="flex items-start gap-2">
-                  <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>
-                    <div className="font-medium text-white">Borrowdale</div>
-                    <div>Borrowdale Village Shopping Centre</div>
-                  </div>
+                <div className="flex items-center gap-2">
+                  <Phone className="w-4 h-4 flex-shrink-0" />
+                  <div className="text-xs">WhatsApp: +263 77 456 7890</div>
                 </div>
-                <div className="flex items-start gap-2">
-                  <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
-                  <div>
-                    <div className="font-medium text-white">Avondale</div>
-                    <div>Avondale Shopping Centre</div>
-                  </div>
+              </div>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">📍 Borrowdale Branch</h4>
+              <div className="space-y-2 text-sm text-gray-400">
+                <div>Borrowdale Village</div>
+                <div>Shopping Centre</div>
+                <div className="flex items-center gap-2 mt-2">
+                  <Phone className="w-4 h-4 flex-shrink-0" />
+                  <div>+263 242 555 210</div>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Phone className="w-4 h-4 flex-shrink-0" />
+                  <div className="text-xs">WhatsApp: +263 77 555 0210</div>
+                </div>
+              </div>
+              <h4 className="font-semibold mb-2 mt-4">📍 Avondale Branch</h4>
+              <div className="space-y-2 text-sm text-gray-400">
+                <div>Avondale Shopping Centre</div>
+                <div className="flex items-center gap-2 mt-2">
+                  <Phone className="w-4 h-4 flex-shrink-0" />
+                  <div>+263 242 333 901</div>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Phone className="w-4 h-4 flex-shrink-0" />
+                  <div className="text-xs">WhatsApp: +263 77 333 0901</div>
                 </div>
               </div>
             </div>
@@ -799,7 +798,7 @@ export default function Home() {
         className={`fixed bottom-40 right-6 bg-primary text-white px-6 py-3 rounded-full shadow-lg transition-opacity hover:opacity-90 z-50 flex items-center gap-2`}
       >
         <Phone className="w-5 h-5" />
-        <span className="font-medium">Call Now</span>
+        <span className="font-medium">Call CBD Branch</span>
       </a>
     </div>
   );
